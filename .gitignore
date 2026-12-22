@@ -22,6 +22,7 @@ build/
 *.db
 *.sqlite
 *.log
+*.tsbuildinfo
 npm-debug.log*
 coverage/
 **/coverage/
